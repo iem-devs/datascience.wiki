@@ -1,0 +1,1 @@
+_IEM Devs is an Alumni backed organization of IEM, Kolkata. Join our chat in [Slack](https://iem-devs.slack.com)!_
